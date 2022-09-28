@@ -23,3 +23,19 @@ Bump the version in `package.json`.
 Run `npm run build`.
 
 Run `npm publish --access public`.
+
+## Internal Releases
+
+Mintlify uses the `internal` tag to release small changes to Mintlify sites before releasing a public version of the library.
+
+To publish an internal release change the version in `package.json` to the form: `1.0.0-internal.1` where the version of the next version being released and the `internal.x` is the number of the internal release for that particular version. See below for how versions should be ordered if you had three public releases and two internal ones.
+
+`1.0.0`
+`1.0.1-internal.1`
+`1.0.1-internal.2`
+`1.0.1`
+`1.0.2`
+
+After updating the version number, run `npm publish --tag internal`. To install the latest internal package, run `npm install @mintlify/components@internal`.
+
+**Warning:** Your internal package will be published to `latest` if you forget the `--tag internal` flag. You can re-set the latest tag by running `npm dist-tags add @mintlify/components@1.0.0 latest --otp=123456` where `1.0.0` is the version you want to set the tag back to and `123456` is your 2FA one-time password.
