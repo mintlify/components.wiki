@@ -20,9 +20,7 @@ Run `npm login` if you aren't logged in already.
 
 Bump the version in `package.json`.
 
-Run `npm run build`.
-
-Run `npm publish --access public`.
+Run `npm run publish-package`
 
 ## Internal Releases
 
