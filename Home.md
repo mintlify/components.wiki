@@ -2,17 +2,17 @@ Welcome to the Mintlify Components wiki!
 
 ## Usage
 
-Run `npm install @mintlify/components` to install the library.
+Run `yarn install @mintlify/components` to install the library.
 
 Then, add `@import "@mintlify/components";` in a css file _before_ your Tailwind imports. The import assumes you are using PostCSS in your project.
 
 ## Contributing
 
-**Run Storybook locally:** `npm run storybook`
+**Run Storybook locally:** `yarn run storybook`
 
 **Test the components locally on your own site:**
 
-1. `npm run build` to build your changes locally
+1. `yarn run build` to build your changes locally
 2. `yarn link` in the library
 3. `yarn link "@mintlify/components"` in the project you want to use the WIP code in.
 
